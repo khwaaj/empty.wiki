@@ -1,4 +1,6 @@
-# [Home](Home)
+## [Home](Home)
+#### [News](Home#News)
+#### [Supported versions](Home#supported-versions)
 
 ## Widevine
 #### [Content Decryption Module](CDM)
