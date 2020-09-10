@@ -1,4 +1,4 @@
 [**HOME**]()<br>
-[**Content Decryption Module** (CDM)](CDM)<br>
-[**Verified Media Path** (VMP)](VMP)<br>
-[**Electron VMP signing** (EVS)](EVS)<br>
+[**Content Decryption Module**](CDM)<br>
+[**Verified Media Path**](VMP)<br>
+[**Electron VMP signing**](EVS)<br>
