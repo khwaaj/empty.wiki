@@ -1,9 +1,9 @@
 # [Home](Home)
 
-# Widevine
+## Widevine
 #### [Content Decryption Module](CDM)
 #### [Verified Media Path](VMP)
 #### [Electron VMP signing](EVS)
 
-# Guides
+## Guides
 #### [Frequently asked questions](FAQ)
